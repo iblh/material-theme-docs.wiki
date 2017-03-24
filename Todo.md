@@ -1,0 +1,3 @@
+- [ ] Update highlight instructions
+- [ ] Update ejs descriptions
+- [ ] Update dependences plugins list
