@@ -1,3 +1,6 @@
 - [ ] Update highlight instructions
 - [ ] Update ejs descriptions
 - [ ] Update dependences plugins list
+- [ ] Improve the PUblicCDN settings
+- [ ] Fonts Settings
+- [ ] Chart API Settings
